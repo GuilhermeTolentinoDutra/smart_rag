@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+qdrant-client
+tiktoken
+python-dotenv
+fastapi
+uvicorn[standard]
+pydantic
+streamlit
+requests
